@@ -1,0 +1,2 @@
+Zbog kolokvijumske nedelje nisam mogao da se posvetim projektu, ove nedelje sam namestio poziciju igraca i implementirao skakanje pritiskom na slovo 'w', trenutno je zabagovano jer se igrac pomera navise i vrati u pocetni polozaj kada dostigne odredjenu visinu(ovo se ponavlja zato sto tajmer nije prekinut), takodje sam implementirao jednu prepreku koja ide ka igracu.
+Sledece nedelje: popraviti skakanje, implementirati da se vise prepreka pojavi na razicita mesta i da se one obrisu kada napuste ekran(tj vidno polje)
