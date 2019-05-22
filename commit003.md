@@ -1,2 +1,7 @@
-Ove nedelje: popravljeno skakanje igraca, prepreka se sada stvara na nasumicnoj poziciji, implementirano osvetljenje.
-Sledece nedelje: pravljenje terena, implementacija koalizije, namestanje pozadine
+Ove nedelje: 
+-popravljeno skakanje igraca, 
+-implementirano osvetljenje scene.
+
+Sledece nedelje: 
+-pravljenje terena, 
+-implementacija koalizije
