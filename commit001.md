@@ -1,2 +1,8 @@
-Prva nedelja: postavljena scena, objekat i kamera, kod je prekopiran iz 07_cube sa drugog casa vezbi, samo su napravljene neke manje izmene.
-Plan za sledecu nedelju: implementirati pomeranje objekta(kocke), implementirati prepreke koje idu ka igracu
+Prva nedelja: 
+-postavljena scena 
+- postavljen objekat (igrac) 
+-postavljena kamera 
+
+Plan za sledecu nedelju: 
+-implementirati pomeranje objekta (igraca)
+-implementirati prepreke koje idu ka igracu
